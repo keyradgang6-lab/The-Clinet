@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "nexus",
+  "version": "1.0.0",
+  "name": "Nexus Utility Client",
+  "description": "Wurst-inspired client-side utility mod: 160+ modules, dark ClickGUI (Right Shift), smart AI / world scanner / autonomous agent (Minus key), Auto Miner, Auto Tool, Base Finder and anti-anti-XRay ore ESP. EN / FA.",
+  "authors": ["Nexus"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.nexus.NexusClient"]
+  },
+  "mixins": ["nexus.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
